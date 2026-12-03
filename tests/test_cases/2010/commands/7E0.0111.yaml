@@ -1,0 +1,8 @@
+command_id: 7E0.0111
+test_cases:
+- expected_values:
+    TP: 86.66667
+  response: '7E8 03 41 11 DD FF FF FF FF '
+- expected_values:
+    TP: 50.98039
+  response: "> 7DF.0111\n7E8 03 41 11 82 FF FF FF FF "

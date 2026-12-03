@@ -1,0 +1,5 @@
+command_id: 7E0.0110
+test_cases:
+- expected_values:
+    MAF: 15.18
+  response: "> 7DF.0110\n7E8 04 41 10 05 EE FF FF FF "
