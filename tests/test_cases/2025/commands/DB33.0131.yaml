@@ -82,6 +82,78 @@ test_cases:
     18DAF15804413120B0
     18DAF18704413120ED
 - expected_values:
+    CLR_DIST: 644
+  response: |-
+    18DAF15804413102D8
+    18DAF1590441310294
+    18DAF15A0441310284
+- expected_values:
+    CLR_DIST: 1154
+  response: |-
+    18DAF15804413104E7
+    18DAF159044131049F
+    18DAF15A0441310482
+- expected_values:
+    CLR_DIST: 1154
+  response: |-
+    18DAF15804413104E7
+    18DAF15904413104A0
+    18DAF15A0441310482
+- expected_values:
+    CLR_DIST: 730
+  response: |-
+    18DAF1590441310296
+    18DAF15A0441310286
+    18DAF15804413102DA
+- expected_values:
+    CLR_DIST: 977
+  response: |-
+    18DAF15904413103EA
+    18DAF1580441310430
+    18DAF15A04413103D1
+- expected_values:
+    CLR_DIST: 1610
+  response: |-
+    18DAF15904413105FF
+    18DAF15A04413105D9
+    18DAF158044131064A
+- expected_values:
+    CLR_DIST: 1611
+  response: |-
+    18DAF1590441310600
+    18DAF15A04413105DA
+    18DAF158044131064B
+- expected_values:
+    CLR_DIST: 1791
+  response: |-
+    18DAF15904413106A8
+    18DAF15A0441310688
+    18DAF15804413106FF
+- expected_values:
+    CLR_DIST: 1792
+  response: |-
+    18DAF15904413106A8
+    18DAF15A0441310689
+    18DAF1580441310700
+- expected_values:
+    CLR_DIST: 3328
+  response: |-
+    18DAF1590441310C9C
+    18DAF15A0441310C55
+    18DAF1580441310D00
+- expected_values:
+    CLR_DIST: 3428
+  response: |-
+    18DAF1590441310D00
+    18DAF15A0441310CB6
+    18DAF1580441310D64
+- expected_values:
+    CLR_DIST: 3559
+  response: |-
+    18DAF1590441310D82
+    18DAF15A0441310D35
+    18DAF1580441310DE7
+- expected_values:
     CLR_DIST: 8414
   response: |-
     18DAF1590441312065
@@ -90,6 +162,12 @@ test_cases:
     18DAF15804413120A0
     18DAF1620441311FEA
     18DAF18704413120DE
+- expected_values:
+    CLR_DIST: 660
+  response: |-
+    18DAF15A0441310284
+    18DAF15804413102D8
+    18DAF1590441310294
 - expected_values:
     CLR_DIST: 8419
   response: |-

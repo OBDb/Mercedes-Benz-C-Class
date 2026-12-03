@@ -1,0 +1,8 @@
+command_id: DB33.015C
+test_cases:
+- expected_values:
+    EOT: 18
+  response: 18DAF15803415C3A
+- expected_values:
+    EOT: 103
+  response: 18DAF15803415C8F
