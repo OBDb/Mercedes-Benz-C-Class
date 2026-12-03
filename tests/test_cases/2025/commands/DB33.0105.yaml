@@ -91,6 +91,42 @@ test_cases:
     18DAF15803410590
     18DAF18703410591
 - expected_values:
+    ECT: 33
+  response: |-
+    18DAF15803410549
+    18DAF15903410549
+    18DAF15A03410549
+- expected_values:
+    ECT: 55
+  response: |-
+    18DAF1580341055F
+    18DAF1590341055F
+    18DAF15A0341055F
+- expected_values:
+    ECT: 56
+  response: |-
+    18DAF1580341055F
+    18DAF15903410560
+    18DAF15A03410560
+- expected_values:
+    ECT: 88
+  response: |-
+    18DAF1580341057F
+    18DAF15903410580
+    18DAF15A03410580
+- expected_values:
+    ECT: 28
+  response: |-
+    18DAF15903410544
+    18DAF15A03410544
+    18DAF15803410544
+- expected_values:
+    ECT: 39
+  response: |-
+    18DAF1590341054F
+    18DAF1580341054F
+    18DAF15A0341054F
+- expected_values:
     ECT: 71
   response: |-
     18DAF1590341056F
@@ -99,6 +135,29 @@ test_cases:
     18DAF15A0341056F
     18DAF1580341056F
     18DAF1620341056F
+- expected_values:
+    ECT: 92
+  response: |-
+    18DAF15903410585
+    18DAF15A03410584
+    18DAF15803410584
+- expected_values:
+    ECT: 93
+  response: |-
+    18DAF15903410585
+    18DAF15A03410585
+    18DAF15803410585
+- expected_values:
+    ECT: 26
+  response: |-
+    18DAF15A03410543
+    18DAF15903410543
+    18DAF15803410542
+- expected_values:
+    ECT: 59
+  response: |-
+    18DAF15A03410563
+    18DAF15803410563
 - expected_values:
     ECT: 71
   response: |-

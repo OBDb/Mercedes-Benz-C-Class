@@ -1,11 +1,11 @@
 command_id: 7E0.0104
 test_cases:
 - expected_values:
-    LOAD_PCT: 16.86275
-  response: 7E80341042B
+    LOAD_PCT: 0
+  response: '7E803410400'
 - expected_values:
-    LOAD_PCT: 18.03922
-  response: 7E80341042E
+    LOAD_PCT: 99.60784
+  response: 7E8034104FE
 - expected_values:
     LOAD_PCT: 18.03922
   response: 7E90341042E
