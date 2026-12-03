@@ -1,0 +1,11 @@
+command_id: DB33.015E
+test_cases:
+- expected_values:
+    FUEL_RATE: 0
+  response: 18DAF15804415E0000
+- expected_values:
+    FUEL_RATE: 4.3
+  response: 18DAF15804415E0056
+- expected_values:
+    FUEL_RATE: 4.95
+  response: 18DAF15804415E0063
