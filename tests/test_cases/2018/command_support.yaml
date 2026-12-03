@@ -116,6 +116,7 @@ supported_commands_by_ecu:
   - 7E5.226050
   - 7E5.226053
   - 7E5.226071
+  - 7E5.226075
   - 7E5.226502
   - 7E5.226504
 unsupported_commands_by_ecu:
@@ -129,4 +130,3 @@ unsupported_commands_by_ecu:
   - 7E3.7EB.0131
   "7E5":
   - 7E5.222526
-  - 7E5.226075
