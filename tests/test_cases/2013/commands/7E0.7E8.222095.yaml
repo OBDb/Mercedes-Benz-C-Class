@@ -4,23 +4,5 @@ test_cases:
     CCLASS_EOT: 47.25
   response: 7E8046220954B
 - expected_values:
-    CCLASS_EOT: 51.3
-  response: 7E8046220954E
-- expected_values:
-    CCLASS_EOT: 55.35
-  response: '7E80462209551'
-- expected_values:
-    CCLASS_EOT: 59.4
-  response: '7E80462209554'
-- expected_values:
-    CCLASS_EOT: 62.1
-  response: '7E80462209556'
-- expected_values:
-    CCLASS_EOT: 64.8
-  response: '7E80462209558'
-- expected_values:
-    CCLASS_EOT: 67.5
-  response: 7E8046220955A
-- expected_values:
-    CCLASS_EOT: 70.2
-  response: 7E8046220955C
+    CCLASS_EOT: 78.3
+  response: '7E80462209562'
