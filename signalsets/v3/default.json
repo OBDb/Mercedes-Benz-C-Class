@@ -60,6 +60,18 @@
   "signals": [
     {"id": "CCLASS_ATF_T_VAR_4", "path": "Transmission", "fmt": {"bix": 24, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 4"}
   ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "2006"}, "freq": 1,
+  "signals": [
+    {"id": "CCLASS_KLEMME_87_FEEDBACK", "path": "Engine", "fmt": { "len": 16, "max": 1279, "mul": 19531, "div": 1000000, "unit": "volts" }, "name": "Terminal 87 feedback"}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "3008"}, "freq": 1,
+  "signals": [
+    {"id": "CCLASS_KLEMME_15_STAT", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Terminal 15 status"}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "D027"}, "freq": 1,
+  "signals": [
+    {"id": "CCLASS_KLEMME_87_STAT", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Terminal 87 status"}
+  ]},
 { "hdr": "7E2", "rax": "7EA", "proto": "15765-4-11bit", "cmd": {"22": "2001"}, "freq": 0.25, "dbgfilter": { "to": 2001, "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013], "from": 2020 },
   "signals": [
     {"id": "CCLASS_TIRE_FL_VSS", "path": "Movement", "fmt": {           "len": 16, "max": 655.34, "div": 100, "nullmax": 655.34, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
