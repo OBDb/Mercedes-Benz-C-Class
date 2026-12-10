@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.222071
+test_cases:
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 12829.16612
+  response: '7E8056220716441'
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 12863.15728
+  response: '7E8056220716485'
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 12904.14663
+  response: 7E80562207164D7
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 12914.6439
+  response: 7E80562207164EC
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 12940.13728
+  response: 7E805622071651F
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 13142.58467
+  response: 7E80562207166B4
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 13382.02245
+  response: '7E8056220716893'
+- expected_values:
+    CCLASS_FUEL_RAIL_P: 13722.93386
+  response: 7E8056220716B3D
