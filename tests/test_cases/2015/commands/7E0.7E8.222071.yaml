@@ -4,23 +4,11 @@ test_cases:
     CCLASS_FUEL_RAIL_P: 12829.16612
   response: '7E8056220716441'
 - expected_values:
-    CCLASS_FUEL_RAIL_P: 12863.15728
-  response: '7E8056220716485'
+    CCLASS_FUEL_RAIL_P: 19837.84479
+  response: 7E8056220719B06
 - expected_values:
-    CCLASS_FUEL_RAIL_P: 12904.14663
-  response: 7E80562207164D7
+    CCLASS_FUEL_RAIL_P: 20341.71385
+  response: 7E8056220719EF6
 - expected_values:
-    CCLASS_FUEL_RAIL_P: 12914.6439
-  response: 7E80562207164EC
-- expected_values:
-    CCLASS_FUEL_RAIL_P: 12940.13728
-  response: 7E805622071651F
-- expected_values:
-    CCLASS_FUEL_RAIL_P: 13142.58467
-  response: 7E80562207166B4
-- expected_values:
-    CCLASS_FUEL_RAIL_P: 13382.02245
-  response: '7E8056220716893'
-- expected_values:
-    CCLASS_FUEL_RAIL_P: 13722.93386
-  response: 7E8056220716B3D
+    CCLASS_FUEL_RAIL_P: 21188.4938
+  response: 7E805622071A594
