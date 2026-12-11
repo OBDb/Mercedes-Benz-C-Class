@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.222095
 test_cases:
 - expected_values:
-    CCLASS_EOT: 189
-  response: 7E804622095B4
+    CCLASS_EOT: 145.8
+  response: '7E80462209594'
 - expected_values:
-    CCLASS_EOT: 190.35
-  response: 7E804622095B5
+    CCLASS_EOT: 202.5
+  response: 7E804622095BE
