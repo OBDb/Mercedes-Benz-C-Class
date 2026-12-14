@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.222030
 test_cases:
 - expected_values:
-    CCLASS_FUEL_TANK_LEVEL: 28.9811
-  response: '7E8056220300122'
+    CCLASS_FUEL_TANK_LEVEL: 27.98175
+  response: '7E8056220300118'
 - expected_values:
-    CCLASS_FUEL_TANK_LEVEL: 46.96937
-  response: 7E80562203001D6
+    CCLASS_FUEL_TANK_LEVEL: 49.96741
+  response: 7E80562203001F4
