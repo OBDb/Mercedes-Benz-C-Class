@@ -1,0 +1,5 @@
+command_id: 60A.481.220001
+test_cases:
+- expected_values:
+    CCLASS_ODO_IC: 189543
+  response: '4810662000102E467'
