@@ -4,7 +4,7 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
-{ "hdr": "60A", "rax": "481", "cmd": {"22": "0001"}, "freq": 30, "dbgfilter": { "to": 2012, "from": 2014 },
+{ "hdr": "60A", "rax": "481", "cmd": {"22": "0001"}, "freq": 30, "dbgfilter": { "to": 2012, "from": 2015 },
   "signals": [
     {"id": "CCLASS_ODO_IC", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
