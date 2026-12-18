@@ -42,13 +42,13 @@
   "signals": [
     {"id": "CCLASS_EOT", "path": "Engine", "fmt": { "len": 8, "max": 290, "min": -54, "mul": 27, "div": 20, "add": -54, "unit": "fahrenheit" }, "name": "Engine oil temperature"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"21": "30"}, "freq": 5, "dbgfilter": { "to": 2012, "from": 2014 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"21": "30"}, "freq": 5, "dbgfilter": { "to": 2012, "from": 2015 },
   "signals": [
     {"id": "CCLASS_TQ_CONV_SLIP", "path": "Transmission", "fmt": {"bix": 8,  "len": 8, "max": 255,                                             "unit": "rpm"        }, "name": "Torque converter slip"},
     {"id": "CCLASS_CURRENT_GEAR", "path": "Transmission", "fmt": {"bix": 80, "len": 8, "max": 255,                                             "unit": "scalar"     }, "name": "Current gear"},
     {"id": "CCLASS_ATF_T_VAR_1",  "path": "Transmission", "fmt": {"bix": 88, "len": 8, "max": 401, "min": -58, "mul": 9, "div": 5, "add": -58, "unit": "fahrenheit" }, "name": "Transmission fluid temperature, variant 1"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"21": "34"}, "freq": 5, "dbgfilter": { "to": 2012, "from": 2014 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"21": "34"}, "freq": 5, "dbgfilter": { "to": 2012, "from": 2015 },
   "signals": [
     {"id": "CCLASS_ATF_T_VAR_3", "path": "Transmission", "fmt": {"bix": 72, "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 3"}
   ]},
