@@ -3,7 +3,9 @@ supported_commands_by_ecu:
   "60A":
   - 60A.481.220001:CCLASS_ODO_IC
   "7DF":
+  - 7DF.0105
   - 7DF.010B
+  - 7DF.010D
   - 7DF.010F
   - 7DF.0110
   - 7DF.0111
