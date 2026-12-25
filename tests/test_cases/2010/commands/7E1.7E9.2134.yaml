@@ -1,0 +1,52 @@
+command_id: 7E1.7E9.2134
+test_cases:
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 64.8
+  response: |-
+    7E9100D613433091362
+    7E921FFFF0D0C070288
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 68.3
+  response: |-
+    7E9100D613433471365
+    7E921FFFF0D0C0702AB
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 71.2
+  response: |-
+    7E9100D6134336D1367
+    7E921FFFF0D0B0702C8
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 61.6
+  response: |-
+    7E9100D613433B2136C
+    7E921FFFF0D0C070268
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 70.4
+  response: |-
+    7E9100D613433B81355
+    7E921FFFF0D0C0702C0
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 66.7
+  response: |-
+    7E9100D613433B8135F
+    7E921FFFF0D0C07029B
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 63.2
+  response: |-
+    7E9100D613433C41355
+    7E921FFFF0D0C070278
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 72.1
+  response: |-
+    7E9100D613433E41360
+    7E921FFFF0D090702D1
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 73.4
+  response: |-
+    7E9100D6134340F1362
+    7E921FFFF0D080702DE
+- expected_values:
+    CCLASS_ATF_T_VAR_3: 74.9
+  response: |-
+    7E9100D613434281364
+    7E921FFFF0D060702ED
