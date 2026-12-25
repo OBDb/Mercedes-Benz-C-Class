@@ -1,0 +1,14 @@
+command_id: 60A.481.220001
+test_cases:
+- expected_values:
+    CCLASS_ODO_IC: 324756
+  response: 4810662000104F494
+- expected_values:
+    CCLASS_ODO_IC: 324757
+  response: 4810662000104F495
+- expected_values:
+    CCLASS_ODO_IC: 324758
+  response: 4810662000104F496
+- expected_values:
+    CCLASS_ODO_IC: 324759
+  response: 4810662000104F497
