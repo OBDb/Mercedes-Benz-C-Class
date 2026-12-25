@@ -7,8 +7,8 @@ test_cases:
     TP: 20.39216
   response: '7E803411134'
 - expected_values:
-    TP: 87.84314
-  response: 7E8034111E0
+    TP: 93.33333
+  response: 7E8034111EE
 - expected_values:
     TP: 50.98039
   response: "> 7DF.0111\n7E8 03 41 11 82 FF FF FF FF "
