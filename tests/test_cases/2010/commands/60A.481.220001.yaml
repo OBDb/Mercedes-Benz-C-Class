@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     CCLASS_ODO_IC: 324763
   response: 4810662000104F49B
+- expected_values:
+    CCLASS_ODO_IC: 324778
+  response: 4810662000104F4AA
