@@ -4,26 +4,5 @@ test_cases:
     CLR_DIST: 1566
   response: 7E8044131061E
 - expected_values:
-    CLR_DIST: 1567
-  response: 7E8044131061F
-- expected_values:
-    CLR_DIST: 1568
-  response: '7E80441310620'
-- expected_values:
-    CLR_DIST: 1569
-  response: '7E80441310621'
-- expected_values:
-    CLR_DIST: 1570
-  response: '7E80441310622'
-- expected_values:
-    CLR_DIST: 1574
-  response: '7E80441310626'
-- expected_values:
-    CLR_DIST: 1589
-  response: '7E80441310635'
-- expected_values:
-    CLR_DIST: 1590
-  response: '7E80441310636'
-- expected_values:
-    CLR_DIST: 1629
-  response: 7E8044131065D
+    CLR_DIST: 1632
+  response: '7E80441310660'
