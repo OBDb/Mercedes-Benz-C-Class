@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LOAD_PCT: 92.54902
   response: 7E8034104EC
+- expected_values:
+    LOAD_PCT: 40.39216
+  response: "7E9 03 41 04 68 \n7E8 03 41 04 67 "
